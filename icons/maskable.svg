@@ -2,9 +2,10 @@
   <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1f2a4d" stroke-width="2"/></pattern></defs>
   <rect width="512" height="512" fill="#111a33"/>
   <rect width="512" height="512" fill="url(#g)"/>
-  <g transform="translate(115 120) scale(8.5)">
-    <rect x="3" y="2" width="22" height="28" rx="3" fill="none" stroke="#ffffff" stroke-width="2.2"/>
-    <path d="M8 9h12M8 14h12M8 19h7" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M22 25l6-12 2.2 1.1-6 12-3.2.9z" fill="#ffe14d"/>
+  <g transform="translate(128 130) scale(8)">
+    <rect x="3" y="5" width="26" height="24" rx="4" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+    <path d="M3 12h26" stroke="#ffffff" stroke-width="2.4"/>
+    <path d="M10 2.5v5M22 2.5v5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M10.5 20.5l3.8 3.8 7.4-8" fill="none" stroke="#ffe14d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

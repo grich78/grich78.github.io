@@ -1,6 +1,6 @@
-/* Գրիչ — service worker: app shell offline + cached fonts.
+/* Սեսիա — service worker: app shell offline + cached fonts.
    Change VERSION after editing any app file, so phones get the update. */
-const VERSION = "grich-app-v3";
+const VERSION = "grich-app-v4";
 const FONTS = "grich-fonts-v1";
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
